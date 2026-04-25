@@ -16,7 +16,7 @@ A GitHub Actions workflow that lets you download files into your repository just
 
 That's it — no tokens or secrets needed.
 
----
+--- i
 
 ## 🚀 Usage
 
@@ -45,6 +45,8 @@ Downloads each file and saves it by its original filename.
 ```
 download: URL1 URL2 URL3
 ```
+
+
 
 **Examples:**
 
